@@ -1,5 +1,3 @@
-CREATE DATABASE IF NOT EXISTS portal_musica;
-USE portal_musica;
 
 CREATE TABLE usuarios (
     id INT AUTO_INCREMENT PRIMARY KEY,
