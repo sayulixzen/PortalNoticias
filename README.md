@@ -74,3 +74,17 @@ Interface construída em HTML e CSS, responsiva e intuitiva, com organização v
 
 ## 🎼 Tema
 Este portal é dedicado a notícias sobre **música, shows e festivais**: lançamentos de álbuns, turnês, line-ups de festivais, entrevistas com artistas e cobertura de eventos musicais.
+
+## 🚀 Como executar o projeto
+
+1. **Banco de dados**: importe o arquivo `dump.sql` no MySQL/MariaDB (cria o banco `portal_musical` com as tabelas e alguns dados de exemplo).
+2. **Configuração**: se necessário, ajuste as credenciais de acesso em `conexao.php` (host, usuário e senha do banco).
+3. **Servidor**: coloque a pasta do projeto no diretório do seu servidor local (ex: `htdocs` do XAMPP) e acesse `index.php` pelo navegador.
+4. **Usuários de teste**: os usuários criados pelo `dump.sql` usam a senha `123456`.
+
+## 🛠️ Tecnologias
+- PHP (PDO + MySQL)
+- HTML5 e CSS3 (sem frameworks externos)
+- Sessões PHP para autenticação
+- `password_hash` / `password_verify` para segurança das senhas
+- Prepared Statements (proteção contra SQL Injection)
